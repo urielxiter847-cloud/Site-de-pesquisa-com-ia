@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>IA Hacker - Gemini Style</title>
+        <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+          <div class="overlay">
+              <div class="container">
+                    <h1>💻 IA Responde (Estilo Gemini)</h1>
+                          <div class="search-box">
+                                  <input type="text" id="userInput" placeholder="Digite sua pergunta..." />
+                                          <button onclick="search()">Enviar</button>
+                                                </div>
+                                                      <div class="response" id="responseArea">
+                                                              <!-- Resposta aparecerá aqui -->
+                                                                    </div>
+                                                                        </div>
+                                                                          </div>
+
+                                                                            <script>
+                                                                                function search() {
+                                                                                      const input = document.getElementById("userInput").value;
+                                                                                            const responseArea = document.getElementById("responseArea");
+
+                                                                                                  if (input.trim() === "") {
+                                                                                                          responseArea.innerHTML = "<p class='error'>⚠️ Por favor, digite uma pergunta.</p>";
+                                                                                                                } else {
+                                                                                                                        // Aqui você pode integrar com a API Gemini futuramente
+                                                                                                                                responseArea.innerHTML = `
+                                                                                                                                          <p><strong>Pergunta:</strong> ${input}</p>
+                                                                                                                                                    <p><strong>Resposta IA:</strong> Esta é uma resposta simulada (placeholder). 😉</p>
+                                                                                                                                                            `;
+                                                                                                                                                                  }
+                                                                                                                                                                      }
+                                                                                                                                                                        </script>
+                                                                                                                                                                        </body>
+                                                                                                                                                                        </html>
